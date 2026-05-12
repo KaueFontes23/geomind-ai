@@ -1,0 +1,48 @@
+/* Fundo geral */
+.stApp {
+    background-color: #0f1117;
+    color: white;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: white ;
+    color: #151823 !important;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    color: #a855f7;
+}
+
+/* Botão */
+.stButton>button {
+    background: linear-gradient(90deg, #7c3aed, #2563eb);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+/* Caixa input */
+.stTextInput input {
+    background-color: #1e2230;
+    color: white;
+    border-radius: 10px;
+}
+
+/* Upload */
+[data-testid="stFileUploader"] {
+    background-color: #1e2230;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Footer assinatura */
+.signature {
+    opacity: 0.4;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 30px;
+}
